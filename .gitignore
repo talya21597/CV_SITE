@@ -1,0 +1,41 @@
+# Build folders
+bin/
+obj/
+.vs/
+
+# Development secrets - NEVER commit these!
+appsettings.Development.json
+secrets.json
+user-secrets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+packages/
+.nuget/
+
+# Visual Studio
+.vs/
+*.suo
+*.sln.docstates
+
+# ReSharper
+.idea/
+*.DotSettings
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Local environment files
+.env
+.env.local
